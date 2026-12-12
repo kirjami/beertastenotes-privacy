@@ -4,9 +4,9 @@
 
 Päivitetty: 12.12.2026 · Sovellus: Beer Taste Notes (`fi.midestouch.beertastenotes`)
 
-## 1. Rekisterinpitäjä
+## 1. Kehittäjä ja yhteystiedot
 
-Miika Kirjavainen (yksityishenkilö, Midestouch). Yhteydenotot: **easytrail.dev@gmail.com**
+Sovelluksen kehittäjä: Mide's Touch. Yhteydenotot: **easytrail.dev@gmail.com**
 
 ## 2. Lyhyesti
 
@@ -52,7 +52,7 @@ Emme myy tai luovuta tietoja kolmansille osapuolille, lukuun ottamatta kohdassa 
 
 ## 9. Oikeutesi
 
-Koska tiedot ovat vain laitteellasi, voit itse tarkastaa, muokata ja poistaa ne. Voit myös ottaa yhteyttä yllä olevaan osoitteeseen. Sinulla on oikeus tehdä valitus tietosuojavaltuutetulle (tietosuoja.fi).
+Koska tiedot ovat vain laitteellasi, voit itse tarkastaa, muokata ja poistaa ne. Voit myös ottaa yhteyttä yllä olevaan osoitteeseen.
 
 ## 10. Muutokset
 
@@ -62,7 +62,7 @@ Päivitämme tätä selostetta tarvittaessa, ja uusin versio on aina tällä siv
 
 # Beer Taste Notes – Privacy Policy
 
-Last updated: 12 Dec 2026 · Controller: Miika Kirjavainen (Midestouch), **easytrail.dev@gmail.com**
+Last updated: 12 Dec 2026 · Developer: Mide's Touch, **easytrail.dev@gmail.com**
 
 ## Summary
 
@@ -86,4 +86,4 @@ In a shared tasting, devices connect directly over the local network (no server)
 
 ## Other
 
-No data is sold or disclosed except for the lookups above. The app is not intended for under-18s. Your data is on your device, so you can view, edit and delete it yourself; you may also contact us or complain to your data protection authority.
+No data is sold or disclosed except for the lookups above. The app is not intended for under-18s. Your data is on your device, so you can view, edit and delete it yourself; you may also contact us at the address above.
